@@ -51,3 +51,7 @@ CUSTOMER_SERVICE_CHATBOT_LLM/
 ├── faiss_index/
 ├── requirements.txt
 └── README.md
+
+## Demo Video
+
+[Watch the 2.8-minute Demo Video](https://youtu.be/3DWNArkjv9I)
